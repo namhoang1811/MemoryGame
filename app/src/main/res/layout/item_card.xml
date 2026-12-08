@@ -1,0 +1,8 @@
+<ImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    android:background="@drawable/card_back"
+    android:padding="7dp"
+    android:scaleType="centerInside"
+    android:focusable="true"
+    android:contentDescription="@string/card_face_down" />

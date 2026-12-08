@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.memorymaster.app-mergeDebugResources-22:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Nam Hoang\\Documents\\NopBai_BTL_De8_MemoryGame_v2\\SourceCode_MemoryGame\\app\\src\\main\\res\\values-v27\\theme.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "227"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "266"
+                    }
+                }
+            ]
+        }
+    ]
+}

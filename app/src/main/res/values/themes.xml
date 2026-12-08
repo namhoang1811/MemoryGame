@@ -1,0 +1,34 @@
+<resources>
+    <color name="surface">#F2F6FB</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="navy">#142C4B</color>
+    <color name="muted">#435D78</color>
+    <color name="blue">#205299</color>
+    <color name="line">#D5E1EF</color>
+    <color name="light_blue">#E6F0FC</color>
+
+    <style name="Theme.MemoryGame" parent="Theme.MemoryGame.Base" />
+    <style name="Theme.MemoryGame.Base" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryVariant">@color/navy</item>
+        <item name="colorOnPrimary">@color/paper</item>
+        <item name="colorSecondary">@color/blue</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/navy</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/blue</item>
+    </style>
+    <style name="Panel">
+        <item name="android:background">@drawable/panel</item>
+        <item name="android:padding">14dp</item>
+    </style>
+    <style name="GameCounter">
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">42dp</item>
+        <item name="android:background">@drawable/metric</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'com.memorymaster'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.memorymaster'
+        minSdk 24
+        targetSdk 35
+        versionCode 3
+        versionName '2.0.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.4.2'
+    implementation 'com.google.android.material:material:1.6.1'
+}

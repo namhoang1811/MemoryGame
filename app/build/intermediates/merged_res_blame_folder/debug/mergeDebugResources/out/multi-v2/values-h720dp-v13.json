@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.memorymaster.app-mergeDebugResources-22:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Nam Hoang\\.gradle\\caches\\8.9\\transforms\\775c83338c0693a30f0c9fa4ec838132\\transformed\\appcompat-1.4.2\\res\\values-h720dp-v13\\values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

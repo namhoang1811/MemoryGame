@@ -1,0 +1,73 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.memorymaster"
+4    android:versionCode="3"
+5    android:versionName="2.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:3:5-17:19
+12        android:allowBackup="false"
+12-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:4:9-36
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.7.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\f583c03cbe649eac199c7dd4d2bfbec6\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+14        android:dataExtractionRules="@xml/data_extraction_rules"
+14-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:6:9-65
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:fullBackupContent="false"
+17-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:5:9-42
+18        android:icon="@drawable/logo_hou"
+18-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:7:9-42
+19        android:label="@string/app_name"
+19-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:8:9-41
+20        android:supportsRtl="true"
+20-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:9:9-35
+21        android:testOnly="true"
+22        android:theme="@style/Theme.MemoryGame" >
+22-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:10:9-48
+23        <activity
+23-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:11:9-16:20
+24            android:name="com.memorymaster.MainActivity"
+24-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:11:19-47
+25            android:exported="true" >
+25-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:11:48-71
+26            <intent-filter>
+26-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:12:13-15:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:13:17-69
+27-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:13:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:14:17-77
+29-->C:\Users\Nam Hoang\Documents\NopBai_BTL_De8_MemoryGame_v2\SourceCode_MemoryGame\app\src\main\AndroidManifest.xml:14:27-74
+30            </intent-filter>
+31        </activity>
+32
+33        <provider
+33-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+34            android:name="androidx.startup.InitializationProvider"
+34-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:27:13-67
+35            android:authorities="com.memorymaster.androidx-startup"
+35-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:28:13-68
+36            android:exported="false" >
+36-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:29:13-37
+37            <meta-data
+37-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+38                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+38-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:32:17-75
+39                android:value="androidx.startup" />
+39-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\6f082eacda83b84f08bfde09a08aeff4\transformed\emoji2-1.0.0\AndroidManifest.xml:33:17-49
+40            <meta-data
+40-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\453b2b919768e546506918b5cdf2f2c6\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:31:13-33:52
+41                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+41-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\453b2b919768e546506918b5cdf2f2c6\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:32:17-78
+42                android:value="androidx.startup" />
+42-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\Nam Hoang\.gradle\caches\8.9\transforms\453b2b919768e546506918b5cdf2f2c6\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:33:17-49
+43        </provider>
+44    </application>
+45
+46</manifest>

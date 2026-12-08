@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="board_sizes">
+        <item>4x4</item><item>4x5</item><item>4x6</item><item>5x6</item><item>6x6</item>
+    </string-array>
+    <string-array name="deck_names">
+        <item>Trái cây</item><item>Động vật</item><item>Vũ trụ</item>
+    </string-array>
+    <color name="blue">#205299</color>
+    <color name="light_blue">#E6F0FC</color>
+    <color name="line">#D5E1EF</color>
+    <color name="muted">#435D78</color>
+    <color name="navy">#142C4B</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="surface">#F2F6FB</color>
+    <string name="about">Thông tin ứng dụng</string>
+    <string name="about_description">Đề tài 8 · Memory Game\nHọc phần Lập trình cho thiết bị di động</string>
+    <string name="about_school">Trường Đại học Mở Hà Nội\nViện Đào tạo và Phát triển Học tập Suốt đời</string>
+    <string name="about_teacher">Giảng viên: ThS. Mai Thị Thúy Hà</string>
+    <string name="app_name">Memory Master</string>
+    <string name="board_label">Kích thước bàn</string>
+    <string name="card_face_down">Thẻ đang úp</string>
+    <string name="card_hidden">Thẻ %1$d, đang úp</string>
+    <string name="card_open">Thẻ %1$d, %2$s</string>
+    <string name="done">Đóng</string>
+    <string name="game_header">Bàn %1$s · %2$d cặp</string>
+    <string name="history">Lịch sử chiến thắng</string>
+    <string name="history_item">%1$s · %2$d lượt · %3$s\n%4$s</string>
+    <string name="history_read_error">Chưa đọc được lịch sử. Bạn có thể mở lại để thử tiếp.</string>
+    <string name="history_write_error">Chưa lưu được ván thắng vào lịch sử.</string>
+    <string name="loading_history">Đang đọc lịch sử…</string>
+    <string name="music">Nhạc nền</string>
+    <string name="new_game">New Game</string>
+    <string name="no_history">Chưa có ván thắng nào.</string>
+    <string name="ready">Chọn kích thước rồi nhấn New Game để bắt đầu.</string>
+    <string name="rule">Lật hai thẻ để tìm một cặp hình giống nhau.</string>
+    <string name="school">Trường Đại học Mở Hà Nội</string>
+    <string name="school_logo">Logo Trường Đại học Mở Hà Nội</string>
+    <string name="score">Score: %1$d</string>
+    <string name="settings">Cài đặt</string>
+    <string name="start_again">Chơi lại</string>
+    <string name="theme_label">Bộ hình cho ván tiếp theo</string>
+    <string name="tries">Tries: %1$d</string>
+    <string name="win">Chiến thắng!</string>
+    <string name="win_summary">Bàn %1$s\nLượt thử: %2$d · Điểm: %3$d\nThời gian: %4$s</string>
+    <style name="GameCounter">
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">42dp</item>
+        <item name="android:background">@drawable/metric</item>
+        <item name="android:textColor">@color/navy</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="Panel">
+        <item name="android:background">@drawable/panel</item>
+        <item name="android:padding">14dp</item>
+    </style>
+    <style name="Theme.MemoryGame" parent="Theme.MemoryGame.Base"/>
+    <style name="Theme.MemoryGame.Base" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryVariant">@color/navy</item>
+        <item name="colorOnPrimary">@color/paper</item>
+        <item name="colorSecondary">@color/blue</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/navy</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/blue</item>
+    </style>
+</resources>
